@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADS Sustentável - Metas de Economia Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ADS Sustentável</h1>
+    <h2>Metas de Economia Pessoal</h2>
+
+    <main>
+        <p>Defina quanto quer guardar por mês e sua meta total, e veja quanto tempo levará e quanto irá juntar no ano.</p>
+
+        <div class="box">
+            <label for="valor">Quanto você quer economizar por mês (R$):</label>
+            <input type="number" id="valor" placeholder="Ex: 50">
+        </div>
+
+        <div class="box">
+            <label for="meta">Meta total que deseja alcançar (R$):</label>
+            <input type="number" id="meta" placeholder="Ex: 2000">
+        </div>
+
+        <button onclick="calcular()">Calcular</button>
+
+        <section id="resultado"></section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
